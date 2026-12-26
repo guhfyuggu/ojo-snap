@@ -17,7 +17,7 @@ CATS = {
     "dubbed-series": "/category/dubbed-series/",
     "cartoon-series": "/category/cartoon-series/",
 }
-PAGES = int(os.environ.get("SNAP_PAGES", "3"))
+PAGES = int(os.environ.get("SNAP_PAGES", "12"))
 
 CARD_RE = re.compile(r'<a href="(https://myseed\.sbs/[^"]+)" title="([^"]*)" class="movie__block')
 IMG_RE = re.compile(r'<img[^>]+(?:src|data-src|data-lazy-src|data-original)="([^"]+)"')
